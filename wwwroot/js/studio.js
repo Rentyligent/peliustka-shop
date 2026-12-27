@@ -172,7 +172,7 @@ const Studio=window.Studio=(()=>{
   };
   go.sample=()=>{
     $('#customer').value='Марія';$('#phone').value='000000000';
-    $('#address').value='Навчальна вулиця, 5';$('#date').value=kyivTomorrow();
+    $('#address').value='Хрещатик, 36';$('#date').value=kyivTomorrow();
     $('#payment').value='demo';quote();
   };
   function prepare(first){
